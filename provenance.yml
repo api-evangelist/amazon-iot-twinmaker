@@ -8,6 +8,15 @@ artifacts:
   authentication/amazon-iot-twinmaker-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-iot-twinmaker-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-iot-twinmaker-pricingplan-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-iot-twinmaker-pricingplan-api
@@ -56,6 +65,24 @@ artifacts:
   collections/amazon-iot-twinmaker-workspaces-list-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-iot-twinmaker-workspaces-list-api
+  compliance/amazon-iot-twinmaker-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-iot-twinmaker-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-iot-twinmaker-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-iot-twinmaker-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-iot-twinmaker-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-iot-twinmaker-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/iot-twinmaker-batch-put-property-error-entry-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -629,6 +656,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-iot-twinmaker-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -636,6 +666,174 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-ld/amazon-iot-twinmaker-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-batch-put-property-values-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-batch-put-property-values-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-component-type-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-component-type-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-entity-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-entity-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-scene-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-scene-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-sync-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-sync-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-workspace-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-create-workspace-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-delete-component-type-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-delete-entity-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-delete-scene-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-delete-sync-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-delete-sync-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-delete-workspace-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-execute-query-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-execute-query-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-component-type-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-entity-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-metadata-transfer-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-pricing-plan-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-pricing-plan-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-property-value-history-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-property-value-history-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-property-value-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-property-value-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-scene-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-scene-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-sync-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-sync-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-get-workspace-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-components-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-entities-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-metadata-transfer-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-properties-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-sync-resources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-workspaces-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-list-workspaces-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-tag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-untag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-component-type-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-component-type-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-entity-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-entity-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-pricing-plan-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-pricing-plan-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-scene-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-workspace-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-iot-twinmaker-update-workspace-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/iot-twinmaker-batch-put-property-error-entry-schema.json:
@@ -1775,7 +1973,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1844,34 +2042,51 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-iot-twinmaker-openapi-original.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-iot-twinmaker-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-iot-twinmaker-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-iot-twinmaker-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-iot-twinmaker-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-iot-twinmaker-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-iot-twinmaker-pricingplan-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-iot-twinmaker-queries-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-iot-twinmaker-sync-jobs-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-iot-twinmaker-tags-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-iot-twinmaker-tags-list-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-iot-twinmaker-workspaces-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-iot-twinmaker-workspaces-list-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-iot-twinmaker-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-iot-twinmaker-patterns.yml:
     method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    evidence: declared in the artifact
   plans/amazon-iot-twinmaker-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -1903,9 +2118,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-iot-twinmaker-workspaces-list-api
   rate-limits/amazon-iot-twinmaker-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-iot-twinmaker-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-iot-twinmaker-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-iot-twinmaker-spectral-rules.yml:
@@ -1924,8 +2142,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/iottwinmaker-2021-11-29.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/iottwinmaker/service/2021-11-29/iottwinmaker-2021-11-29.json
+      (sha256 4ed54955625d, fetched 2026-11-11T21:11:13+00:00)
+  terms/amazon-iot-twinmaker-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-iot-twinmaker-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-iot-twinmaker-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-iot-twinmaker-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-iot-twinmaker-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-iot-twinmaker-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-iot-twinmaker-well-known.yml:
     method: unknown
     evidence: no authorship recorded

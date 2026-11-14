@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://aws.amazon.com/iot-twinmaker/pricing/
+name: Amazon IoT TwinMaker API Plans
 sources:
 - https://aws.amazon.com/iot-twinmaker/pricing/
 provenance:
@@ -82,7 +83,7 @@ plans:
 rate_limit_statements:
 - The AWS IoT TwinMaker unified data access APIs retrieve up to 20 KB of data per API call.
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid

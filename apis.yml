@@ -1,9 +1,13 @@
 aid: amazon-iot-twinmaker
+
 name: Amazon IoT TwinMaker
-description: AWS IoT TwinMaker makes it easier for developers to create digital twins of real-world systems such as buildings,
-  factories, and industrial equipment. You can use AWS IoT TwinMaker to build operational digital twin applications to visualize,
-  monitor, and diagnose complex operational systems.
+
+description: AWS IoT TwinMaker makes it easier for developers to create digital twins of real-world systems such as buildings, factories, and
+  industrial equipment. You can use AWS IoT TwinMaker to build operational digital twin applications to visualize, monitor, and diagnose complex
+  operational systems.
+
 type: Index
+
 deliveryModel:
   model: saas
   open_source: false
@@ -16,6 +20,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: freemium
   onboarding: self-serve
@@ -26,14 +31,16 @@ accessModel:
   gated_source:
   - onboarding
   label: Freemium · Self-serve signup
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-iot-twinmaker.png
+
 tags:
 - Amazon Web Services
 - 3D Visualization
@@ -46,153 +53,62 @@ tags_raw:
 - Digital Twin
 - Industrial IoT
 - IoT
+
 url: https://raw.githubusercontent.com/api-evangelist/amazon-iot-twinmaker/refs/heads/main/apis.yml
+
 created: '2026-03-16'
+
 modified: '2026-05-19'
+
 specificationVersion: '0.23'
-apis:
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-pricingplan-api
-  name: Amazon IoT TwinMaker Pricingplan API
-  description: The Pricingplan API from Amazon IoT TwinMaker — 1 operation(s) for pricingplan.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Pricingplan
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-pricingplan-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-queries-api
-  name: Amazon IoT TwinMaker Queries API
-  description: The Queries API from Amazon IoT TwinMaker — 1 operation(s) for queries.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Query
-  tags_raw:
-  - Queries
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-queries-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-sync-jobs-api
-  name: Amazon IoT TwinMaker Sync Jobs API
-  description: The Sync Jobs API from Amazon IoT TwinMaker — 1 operation(s) for sync jobs.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Sync Jobs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-sync-jobs-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-tags-api
-  name: Amazon IoT TwinMaker Tags API
-  description: The Tags API from Amazon IoT TwinMaker — 1 operation(s) for tags.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-tags-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-tags-list-api
-  name: Amazon IoT TwinMaker Tags List API
-  description: The Tags List API from Amazon IoT TwinMaker — 1 operation(s) for tags list.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Tags List
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-tags-list-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-workspaces-api
-  name: Amazon IoT TwinMaker Workspaces API
-  description: The Workspaces API from Amazon IoT TwinMaker — 15 operation(s) for workspaces.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Workspace
-  tags_raw:
-  - Workspaces
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-workspaces-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-workspaces-list-api
-  name: Amazon IoT TwinMaker Workspaces List API
-  description: The Workspaces List API from Amazon IoT TwinMaker — 1 operation(s) for workspaces list.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Workspaces List
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-workspaces-list-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-twinmaker/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-twinmaker/faqs/
-- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-operations-api
-  name: Amazon IoT TwinMaker Iot Twinmaker Operations API
-  description: >-
-    The Iot Twinmaker Operations API from Amazon IoT TwinMaker — 11 operation(s) for iot twinmaker operations.
-  humanURL: https://aws.amazon.com/iot-twinmaker/
-  baseURL: https://iottwinmaker.amazonaws.com
-  tags:
-  - Iot Twinmaker Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-twinmaker-operations-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-iot-twinmaker-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-iot-twinmaker-rules.yml
+- type: Spectral
+  url: rules/amazon-iot-twinmaker-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-iot-twinmaker-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-iot-twinmaker-data-model.yml
+- type: CLI
+  url: cli/amazon-iot-twinmaker-cli.yml
+- type: Conventions
+  url: conventions/amazon-iot-twinmaker-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Lifecycle
+  url: lifecycle/amazon-iot-twinmaker-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-iot-twinmaker-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-iot-twinmaker-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-iot-twinmaker-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-iot-twinmaker-security.txt
+- type: WellKnown
+  url: well-known/amazon-iot-twinmaker-well-known.yml
+- type: Hosts
+  url: hosts/amazon-iot-twinmaker-hosts.yml
+- type: Vendors
+  url: vendors/amazon-iot-twinmaker-vendors.yml
+- type: SDKs
+  url: packages/amazon-iot-twinmaker-packages.yml
+- type: Packages
+  url: packages/amazon-iot-twinmaker-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
 - type: Plans
   url: plans/amazon-iot-twinmaker-plans-pricing.yml
 - type: RateLimits
@@ -271,6 +187,219 @@ common:
     description: Receives real-time device data for digital twin updates.
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-iot-twinmaker-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-iot-twinmaker-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-iot-twinmaker-eligibility.yml
+
+apis:
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-pricingplan-api
+  name: Amazon IoT TwinMaker Pricingplan API
+  description: The Pricingplan API from Amazon IoT TwinMaker — 1 operation(s) for pricingplan.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Pricingplan
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-pricingplan-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-update-pricing-plan-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-get-pricing-plan-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-update-pricing-plan-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-get-pricing-plan-request-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-queries-api
+  name: Amazon IoT TwinMaker Queries API
+  description: The Queries API from Amazon IoT TwinMaker — 1 operation(s) for queries.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Query
+  tags_raw:
+  - Queries
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-queries-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-execute-query-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-execute-query-response-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-sync-jobs-api
+  name: Amazon IoT TwinMaker Sync Jobs API
+  description: The Sync Jobs API from Amazon IoT TwinMaker — 1 operation(s) for sync jobs.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Sync Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-sync-jobs-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-get-sync-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-create-sync-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-create-sync-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-delete-sync-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-get-sync-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-delete-sync-job-response-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-tags-api
+  name: Amazon IoT TwinMaker Tags API
+  description: The Tags API from Amazon IoT TwinMaker — 1 operation(s) for tags.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-tags-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-tag-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-untag-resource-response-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-tags-list-api
+  name: Amazon IoT TwinMaker Tags List API
+  description: The Tags List API from Amazon IoT TwinMaker — 1 operation(s) for tags list.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Tags List
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-tags-list-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-tags-for-resource-response-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-workspaces-api
+  name: Amazon IoT TwinMaker Workspaces API
+  description: The Workspaces API from Amazon IoT TwinMaker — 15 operation(s) for workspaces.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Workspace
+  tags_raw:
+  - Workspaces
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-workspaces-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-get-workspace-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-create-workspace-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-update-workspace-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-create-workspace-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-update-workspace-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-delete-workspace-request-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-workspaces-list-api
+  name: Amazon IoT TwinMaker Workspaces List API
+  description: The Workspaces List API from Amazon IoT TwinMaker — 1 operation(s) for workspaces list.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Workspaces List
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-workspaces-list-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-twinmaker/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-twinmaker/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-workspaces-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-workspaces-request-schema.json
+- aid: amazon-iot-twinmaker:amazon-iot-twinmaker-operations-api
+  name: Amazon IoT TwinMaker Iot Twinmaker Operations API
+  description: >-
+    The Iot Twinmaker Operations API from Amazon IoT TwinMaker — 11 operation(s) for iot twinmaker operations.
+  humanURL: https://aws.amazon.com/iot-twinmaker/
+  baseURL: https://iottwinmaker.amazonaws.com
+  tags:
+  - Iot Twinmaker Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-twinmaker-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-get-metadata-transfer-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-sync-resources-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-properties-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-components-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-metadata-transfer-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-twinmaker-list-entities-request-schema.json
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -281,8 +410,12 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6
